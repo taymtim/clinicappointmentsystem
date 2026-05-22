@@ -1,0 +1,6 @@
+===== CLINIC APPOINTMENT REPORT =====
+Generated: 22/05/2026 3:48:17 pm
+
+Total Active Appointments: 2
+
+TODAY'S APPOINTMENTS

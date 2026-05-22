@@ -1,0 +1,14 @@
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\bin\Debug\net8.0\ClinicAppointmentSystem.com.exe
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\bin\Debug\net8.0\ClinicAppointmentSystem.com.deps.json
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\bin\Debug\net8.0\ClinicAppointmentSystem.com.runtimeconfig.json
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\bin\Debug\net8.0\ClinicAppointmentSystem.com.dll
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\bin\Debug\net8.0\ClinicAppointmentSystem.com.pdb
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\obj\Debug\net8.0\ClinicAppointmentSystem.com.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\obj\Debug\net8.0\ClinicAppointmentSystem.com.AssemblyInfoInputs.cache
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\obj\Debug\net8.0\ClinicAppointmentSystem.com.AssemblyInfo.cs
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\obj\Debug\net8.0\ClinicAppointmentSystem.com.csproj.CoreCompileInputs.cache
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\obj\Debug\net8.0\ClinicAppointmentSystem.com.dll
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\obj\Debug\net8.0\refint\ClinicAppointmentSystem.com.dll
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\obj\Debug\net8.0\ClinicAppointmentSystem.com.pdb
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\obj\Debug\net8.0\ClinicAppointmentSystem.com.genruntimeconfig.cache
+C:\Users\ZZ143\Desktop\ClinicAppointmentSystem.com\ClinicAppointmentSystem.com\obj\Debug\net8.0\ref\ClinicAppointmentSystem.com.dll

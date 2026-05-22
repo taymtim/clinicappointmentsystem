@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ClinicAppointmentSystem.com/1.0.0": {
+        "runtime": {
+          "ClinicAppointmentSystem.com.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ClinicAppointmentSystem.com/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
